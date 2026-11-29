@@ -7711,3 +7711,21 @@ window.BACKGROUNDS_REGISTRY["pie_vii_chapelle_sixtine_papaute"] = {
   "summary": "Élu en 1800 et confronté aux bouleversements napoléoniens, le pape Pie VII incarne la résilience spirituelle de l'Église romaine, célébrée dans la majesté liturgique de la chapelle Sixtine.",
   "text": "<h4>Un pontificat marqué par l'exil et la restauration</h4>\n<p>Signataire du Concordat de 1801 puis contraint de couronner Napoléon Ier en 1804 avant d'être retenu prisonnier à Savone et à Fontainebleau, le pape Pie VII (Barnaba Chiaramonti) retrouve Rome en triomphe en 1814. Son retour au Vatican symbolise la continuité millénaire de la papauté face aux secousses révolutionnaires et impériales.</p>\n<h4>La liturgie pontificale sous les fresques de la Renaissance</h4>\n<p>Dans l'enceinte sacrée de la chapelle Sixtine, les cérémonies solennelles de la cour pontificale déploient un cérémonial immuable — trône sous dais pourpre, mitre, chape brodée et hommage des ordres religieux — sous le regard tutélaire des grands maîtres de la Renaissance italienne, unissant la foi catholique à l'héritage artistique de Rome.</p>"
 };
+
+window.BACKGROUNDS_REGISTRY["assassinat_eveque_de_liege_guillaume_de_la_marck"] = {
+  "id": "assassinat_eveque_de_liege_guillaume_de_la_marck",
+  "title": "L'Assassinat de l'Évêque de Liège et le Sanglier des Ardennes",
+  "category": "Histoire & Littérature",
+  "keywords": ["évêque de liège", "guillaume de la marck", "louis de bourbon", "quentin durward", "walter scott"],
+  "summary": "En 1482, le seigneur de guerre Guillaume de La Marck fait assassiner le prince-évêque de Liège Louis de Bourbon, un épisode brutal de la fin du Moyen Âge popularisé au XIXe siècle par le roman Quentin Durward de Walter Scott.",
+  "text": "<h4>La révolte liégeoise et la brutalité de Guillaume de La Marck</h4>\n<p>À la fin du XVe siècle, la principauté ecclésiastique de Liège est déchirée par les luttes de pouvoir entre le roi de France Louis XI, le duc de Bourgogne Charles le Téméraire et les factions urbaines. Soutenu par la France, le redoutable seigneur Guillaume de La Marck, surnommé le « Sanglier des Ardennes » pour sa férocité au combat, entre en conflit ouvert avec le prince-évêque Louis de Bourbon. Le 30 août 1482, La Marck attire le prélat dans une embuscade près de Liège et le fait massacrer, s'emparant de la cité dans un climat de terreur.</p>\n<h4>La transfiguration romanesque par Walter Scott</h4>\n<p>En 1823, l'écrivain écossais Walter Scott s'empare de ce fait historique dans son roman <em>Quentin Durward</em>, en déplaçant l'exécution au cœur même du palais épiscopal lors d'une orgie nocturne de soudards. Ce récit flamboyant, mêlant fanatisme politique, profanation du sacré et déchaînement des passions, devient l'un des grands archétypes du Moyen Âge sombre et dramatique cher au romantisme européen.</p>"
+};
+
+window.BACKGROUNDS_REGISTRY["medee_colchide_vengeance_infanticide"] = {
+  "id": "medee_colchide_vengeance_infanticide",
+  "title": "Médée : La Magicienne de Colchide et la Vengeance Tragique",
+  "category": "Mythologie",
+  "keywords": ["médée", "jason", "colchide", "corinthe", "euripide", "sénèque"],
+  "summary": "Fille du roi Éétès de Colchide et magicienne redoutable, Médée trahit sa patrie par amour pour Jason avant d'être répudiée à Corinthe, déclenchant l'une des vengeances les plus terribles de la tragédie antique.",
+  "text": "<h4>De la Toison d'or à l'exil à Corinthe</h4>\n<p>Petite-fille du Soleil (Hélios) et nièce de Circé, la princesse Médée aide le héros grec Jason à conquérir la Toison d'or grâce à ses sortilèges, n'hésitant pas à tuer son propre frère Apsyrtos pour couvrir leur fuite. Réfugié à Corinthe avec ses deux fils, le couple connaît toutefois la rupture lorsque Jason décide d'épouser Créuse, la fille du roi Créon, condamnant Médée à l'exil.</p>\n<h4>Le déchirement de l'amour maternel et de la fureur</h4>\n<p>Immortalisée par les tragédies d'Euripide et de Sénèque, la figure de Médée incarne le paroxysme de la passion trahie. Après avoir envoyé à sa rivale une tunique empoisonnée qui la consume vivante, la magicienne se résout à frapper Jason dans ce qu'il a de plus cher : elle immole ses propres enfants, oscillant jusqu'au dernier instant entre la tendresse maternelle et la soif implacable de vengeance.</p>"
+};
