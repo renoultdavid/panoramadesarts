@@ -7738,3 +7738,48 @@ window.BACKGROUNDS_REGISTRY["ivanhoe_rebecca_templier_bois_guilbert"] = {
   "summary": "Dans le roman historique Ivanhoé (1819) de Walter Scott, l'assaut du château de Torquilstone et l'enlèvement de la jeune juive Rébecca par le templier Brian de Bois-Guilbert cristallisent les tensions féodales et religieuses de l'Angleterre médiévale.",
   "text": "<h4>Le choc des mondes dans l'Angleterre de Richard Cœur de Lion</h4>\n<p>Publié en 1819, <em>Ivanhoé</em> de Walter Scott plonge le lecteur au XIIe siècle, dans une Angleterre divisée entre conquérants normands et noblesse saxonne. Capturée avec son père Isaac d'York par des seigneurs normands, la belle et vertueuse Rébecca est enfermée dans la forteresse de Torquilstone, où le chevalier templier Brian de Bois-Guilbert s'éprend d'elle d'une passion violente et interdite.</p>\n<h4>L'incendie de la forteresse et la fuite tragique</h4>\n<p>Lorsque les hors-la-loi menés par Robin des Bois et le Chevalier Noir prennent d'assaut Torquilstone et livrent le château aux flammes, Bois-Guilbert fend les décombres embrasés pour enlever Rébecca de force. Ce drame chevaleresque, mêlant héroïsme, fanatisme et passion contrariée, nourrit durablement l'imaginaire médiéval du romantisme européen.</p>"
 };
+
+window.BACKGROUNDS_REGISTRY["la_mort_de_sardanapale_assyrie_byron"] = {
+  "id": "la_mort_de_sardanapale_assyrie_byron",
+  "title": "Sardanapale : Le Dernier Roi d'Assyrie et le Drame de Byron",
+  "category": "Histoire & Littérature",
+  "keywords": ["sardanapale", "assyrie", "ninive", "byron", "diodore"],
+  "summary": "Figure légendaire inspirée du roi assyrien Assurbanipal, Sardanapale préfère périr sur un bûcher monumental avec ses trésors et ses favorites plutôt que de tomber aux mains des révoltés qui assiègent Ninive.",
+  "text": "<h4>De Diodore de Sicile à la tragédie romantique</h4>\n<p>Transmis par l'historien grec Diodore de Sicile, le récit de la fin du dernier souverain de Ninive incarne dès l'Antiquité le paradoxe d'un monarque à la fois voluptueux et inflexible. Assiégé dans son palais par les Mèdes et les Babyloniens révoltés, Sardanapale fait dresser un immense bûcher au cœur de sa demeure pour y consumer ses richesses, ses chevaux et ses concubines.</p>\n<h4>Le détachement fatal du héros byronien</h4>\n<p>En 1821, le poète anglais Lord Byron porte cette légende à la scène dans sa tragédie <em>Sardanapale</em>, transformant le despote antique en un héros romantique désabusé. Loin de toute lâcheté, son suicide collectif devient un acte de défi souverain face à la chute inéluctable d'un empire, mêlant l'ivresse du faste oriental à la fascination de l'anéantissement.</p>"
+};
+
+window.BACKGROUNDS_REGISTRY["hamlet_shakespeare_yorick_ophelie"] = {
+  "id": "hamlet_shakespeare_yorick_ophelie",
+  "title": "Hamlet de Shakespeare : Le Crâne de Yorick et la Mort d'Ophélie",
+  "category": "Littérature & Théâtre",
+  "keywords": ["hamlet", "shakespeare", "horatio", "yorick", "ophélie", "elseneur"],
+  "summary": "Chef-d'œuvre de William Shakespeare (vers 1601), la tragédie d'Hamlet explore le doute existentiel, la folie et la vanité de la condition humaine à travers la méditation du prince sur le crâne de Yorick et la noyade d'Ophélie.",
+  "text": "<h4>La folie d'Ophélie et la noyade au saule</h4>\n<p>Rejetée par Hamlet et bouleversée par le meurtre de son père Polonius, la jeune Ophélie sombre dans l'égarement. Au quatrième acte, la reine Gertrude relate comment la jeune fille, venue suspendre des guirlandes de fleurs aux branches d'un saule pleureur au bord d'un ruisseau, glisse dans l'eau et se laisse porter par le courant en chantant de vieux cantiques, jusqu'à ce que ses vêtements alourdis l'entraînent au fond.</p>\n<h4>« Hélas, pauvre Yorick ! » : le memento mori d'Elseneur</h4>\n<p>Au cinquième acte, dans le cimetière du château d'Elseneur, Hamlet et son fidèle ami Horatio s'arrêtent devant deux fossoyeurs qui creusent la tombe d'Ophélie. En exhumant le crâne du bouffon Yorick, compagnon de son enfance, le prince du Danemark se livre à une méditation poignante sur l'égalité absolue des hommes devant la mort, juste avant l'arrivée du cortège funèbre.</p>"
+};
+
+window.BACKGROUNDS_REGISTRY["bataille_de_poitiers_1356_jean_le_bon"] = {
+  "id": "bataille_de_poitiers_1356_jean_le_bon",
+  "title": "La Bataille de Poitiers (1356) : Jean II le Bon et la Chevalerie Française",
+  "category": "Histoire & Moyen Âge",
+  "keywords": ["poitiers", "1356", "jean le bon", "philippe le hardi", "prince noir", "froissart"],
+  "summary": "Le 19 septembre 1356, lors de la guerre de Cent Ans, l'armée française est écrasée à Nouaillé-Maupertuis par les forces anglo-gasconnes du Prince Noir, mais la résistance héroïque du roi Jean II le Bon et de son fils Philippe marque la mémoire chevaleresque.",
+  "text": "<h4>Un désastre militaire de la guerre de Cent Ans</h4>\n<p>Dix ans après Crécy, la chevalerie française se heurte de nouveau aux archers anglais commandés par Édouard de Woodstock, dit le Prince Noir. Engagée sur un terrain accidenté et planté de vignes près de Poitiers, la charge française est décimée, plongeant le royaume de France dans une crise politique et financière majeure.</p>\n<h4>« Père, gardez-vous à droite ! »</h4>\n<p>Encerclé au cœur de la mêlée, le roi Jean II le Bon refuse de fuir et combat à pied avec sa hache d'armes, protégé par son plus jeune fils, le futur duc de Bourgogne Philippe le Hardi. Capturé avec son fils et emmené en captivité à Londres, le souverain incarne aux yeux des chroniqueurs médiévaux comme Jean Froissart l'idéal tragique de l'honneur chevaleresque jusque dans la défaite.</p>"
+};
+
+window.BACKGROUNDS_REGISTRY["bataille_de_taillebourg_1242_saint_louis"] = {
+  "id": "bataille_de_taillebourg_1242_saint_louis",
+  "title": "La Bataille de Taillebourg (1242) : Saint Louis et la Souveraineté Capétienne",
+  "category": "Histoire & Moyen Âge",
+  "keywords": ["taillebourg", "1242", "saint louis", "louis ix", "henri iii", "charente"],
+  "summary": "Le 21 juillet 1242, le roi Louis IX (Saint Louis) force le passage du pont de Taillebourg sur la Charente et met en déroute l'armée anglaise d'Henri III alliée aux barons poitevins révoltés.",
+  "text": "<h4>La révolte féodale et l'intervention anglaise</h4>\n<p>Contestant l'autorité royale dans le Poitou et la Saintonge, le comte Hugues X de Lusignan appelle à son secours le roi d'Angleterre Henri III. À la tête de l'ost royal, le jeune roi Louis IX marche vers le sud-ouest pour briser cette coalition qui menace l'unité du domaine capétien.</p>\n<h4>L'assaut décisif du pont sur la Charente</h4>\n<p>Le 21 juillet 1242, face aux troupes anglaises retranchées sur la rive gauche de la Charente, Saint Louis s'élance personnellement à la tête de ses chevaliers sur l'étroit pont de pierre de Taillebourg. Cette charge audacieuse rompt les lignes adverses, contraignant Henri III à une retraite précipitée et consolidant durablement le prestige royal de Louis IX.</p>"
+};
+
+window.BACKGROUNDS_REGISTRY["pieta_deploration_du_christ"] = {
+  "id": "pieta_deploration_du_christ",
+  "title": "La Pietà : La Déploration sur le Christ Mort",
+  "category": "Religion & Iconographie",
+  "keywords": ["pietà", "déploration", "christ mort", "vierge marie", "marie-madeleine"],
+  "summary": "Thème majeur de l'art chrétien occidental, la Pietà représente la Vierge Marie recueillant sur ses genoux le corps supplicié du Christ descendu de la Croix, entourée parfois de saint Jean et de Marie-Madeleine.",
+  "text": "<h4>De la mystique médiévale à la déploration</h4>\n<p>Apparue dans la dévotion germanique du XIVe siècle sous le nom de <em>Vesperbild</em>, l'image de la Vierge de Pitié — bien que absente des Évangiles canoniques — s'impose comme l'un des sommets de la compassion chrétienne. Elle invite le fidèle à contempler simultanément la douleur maternelle de Marie et le sacrifice rédempteur de son Fils.</p>\n<h4>Une architecture de douleur et de recueillement</h4>\n<p>Dans la tradition occidentale, la composition s'organise souvent autour du corps blafard du Sauveur étendu au pied du Golgotha ou à l'entrée du sépulcre, soutenu par sa mère dont les bras écartés rappellent la Croix, tandis que Marie-Madeleine baise ses pieds percés et que les disciples veillent dans la pénombre.</p>"
+};
